@@ -1,0 +1,31 @@
+# Ahmed Abdelrahman (أحمد عبد الرحمن)
+
+> CTO and ERP/AI consultant. Builds on ERPNext and Frappe since 2014 and adds AI on top: RAG, tool-calling AI agents and Arabic/English assistants on live ERP data. CTO at Majal Tech, Milestone KSA and Yalla Business; consultant to other companies in Saudi Arabia and the Gulf. Based in Istanbul, works remotely in Arabic and English. Second certified ERPNext Specialist on Frappe School.
+
+Contact: ahmad18189@gmail.com · LinkedIn: https://www.linkedin.com/in/ahmad18189/ · GitHub: https://github.com/ahmad18189
+
+## Services
+
+- AI assistants on business data: RAG and tool-calling agents that answer from live ERPNext records in Arabic or English, respect each user's permissions and require human approval before any write. Local models (Ollama) or cloud (OpenAI-compatible APIs, OpenRouter).
+- ERPNext / Frappe implementation and rescue: architecture, custom DocTypes, workflows, reports, permissions, data migration, production support.
+- Integrations: WhatsApp (Unifonic, Azeer), payment gateways (Tap, PayTabs), Mokafaa loyalty, Foodics POS migration, third-party APIs.
+- Multi-tenant SaaS on Frappe: tenant provisioning, signup flows, control plane.
+- Fractional CTO and technical advisory: architecture reviews, roadmaps, leading remote teams, adopting AI coding tools (Claude Code, Cursor).
+
+Engagements: consultation call, fixed-scope project, ongoing fractional CTO, team workshops on AI-assisted development, RAG and agents.
+
+## Open source
+
+- [ERPNext-AI-Assistant](https://github.com/ahmad18189/erpnext_ai_assistant): Arabic/English AI chat panel inside Frappe Desk; permission-aware answers, charts, memory, approve-before-write. MIT.
+- [ERPNext AI Assistant (desktop)](https://github.com/ahmad18189/ERPNext-AI-Assistant): local-first assistant with RAG over ERP metadata and docs; Ollama or OpenRouter; Electron + FastAPI.
+- [Solis](https://github.com/ahmad18189/solis): agentic tool-calling chat for Frappe Desk on self-hosted Ollama.
+- [Unifonic WhatsApp for Frappe](https://github.com/ahmad18189/unifonic_whatsapp): multi-account WhatsApp inbox, webhooks and ERPNext notifications.
+- [Azeer WhatsApp](https://github.com/ahmad18189/azeer_whatsapp): send ERPNext Sales Invoices on WhatsApp via Azeer.
+- [mokafaa-client](https://pypi.org/project/mokafaa-client/), [FortiPassValidator](https://pypi.org/project/FortiPassValidator/): Python packages on PyPI.
+
+## Profiles
+
+- Website: https://ahmad18189.github.io/
+- LinkedIn: https://www.linkedin.com/in/ahmad18189/
+- GitHub: https://github.com/ahmad18189
+- AI Lounge: https://ai.lounge.ai/@ahmad18189
