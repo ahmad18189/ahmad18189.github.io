@@ -24,6 +24,14 @@ Engagements: consultation call, fixed-scope project, ongoing fractional CTO, tea
 - [Azeer WhatsApp](https://github.com/ahmad18189/azeer_whatsapp): send invoices on WhatsApp via Azeer.
 - [mokafaa-client](https://pypi.org/project/mokafaa-client/), [FortiPassValidator](https://pypi.org/project/FortiPassValidator/): Python packages on PyPI.
 
+## ERPNext and Frappe
+
+Ahmed is an ERPNext consultant and Frappe developer since 2014 (second certified ERPNext Specialist on Frappe School), mostly for companies in Saudi Arabia and the Gulf: ERPNext implementation, ERPNext customization, custom Frappe apps, rescue of stuck or slow ERPNext projects, upgrades, ERPNext integrations (WhatsApp via Unifonic and Azeer, Tap, PayTabs, Mokafaa, Foodics) and AI assistants for ERPNext. Arabic and English.
+Details: https://ahmad18189.github.io/erpnext-frappe-consultant/
+Arabic page (مستشار ومطور ERPNext وFrappe): https://ahmad18189.github.io/ar/
+
+Name variants: Ahmed Abdelrahman, Ahmad Abdelrahman, Ahmed Abdel Rahman, أحمد عبد الرحمن, أحمد عبدالرحمن, ahmad18189.
+
 ## Profiles
 
 - Website: https://ahmad18189.github.io/
